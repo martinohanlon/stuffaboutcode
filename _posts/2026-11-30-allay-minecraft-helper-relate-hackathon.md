@@ -1,5 +1,5 @@
 ---
-title: 'Allay: A Minecraft AI Helper Built on Relate DB'
+title: 'Allay: A Minecraft AI Helper Built on Relate by Neo4j'
 date: 2026-11-30 10:00:00 +00:00
 tags: [neo4j, relate, minecraft, graph-database, hackathon]
 canonical_url: https://neo4j.com/blog/graph-database/allay-a-minecraft-ai-helper-built-on-relate-by-neo4j/
